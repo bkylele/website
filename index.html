@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
   To fill in: search for "{{" and replace each placeholder.
-  Put your CV next to this file as cv.pdf.
+  Put your CV and photo next to this file as cv.pdf and photo.jpg.
 -->
 <html lang="en">
 <head>
@@ -11,13 +11,15 @@
 <style>
 body{margin:40px auto;max-width:650px;line-height:1.6;font-size:18px;color:#444;padding:0 10px}
 h1,h2{line-height:1.2}
+img{float:right;width:150px;margin:0 0 10px 20px}
 </style>
 </head>
 <body>
 
+<img src="photo.jpg" alt="Photo of {{NAME}}">
 <h1>{{NAME}}</h1>
 <p>PhD student, {{DEPARTMENT}}, {{UNIVERSITY}}<br>
-<a href="mailto:{{EMAIL}}">{{EMAIL}}</a> · <a href="cv.pdf">CV</a></p>
+<a href="mailto:{{EMAIL}}">{{EMAIL}}</a> · <a href="cv.pdf">CV</a> · <a href="https://github.com/{{GITHUB_USERNAME}}">GitHub</a></p>
 
 <h2>About</h2>
 <p>I am a PhD student at {{UNIVERSITY}}, advised by {{ADVISOR}}. I work on {{RESEARCH_INTERESTS}}.</p>
